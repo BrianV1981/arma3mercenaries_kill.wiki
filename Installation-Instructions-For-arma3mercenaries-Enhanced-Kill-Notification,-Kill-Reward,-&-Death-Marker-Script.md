@@ -20,6 +20,12 @@ To integrate the **arma3mercenaries Killfeed, Reward, and Death Marker System** 
 ## 3. Update Your Mission Files
 1. Be careful not to overwrite your init.sqf file. the one in this repository is only an example of how to configure the respective files.
 
-Add this line of code to your mission init.sqf
+Add this line of code to your mission init.sqf in you main mission folder:
 ```cpp
 #include "scripts\kill\arma3mercenaries_killCfg.hpp"
+```
+
+Add this line of code to your mission XEH_postInit.sqf in your main mission folder:
+```cpp
+execVM "scripts\kill\arma3mercenaries_kill_XEHCfg.sqf";"
+```
